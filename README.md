@@ -1,6 +1,7 @@
 <a href="url"><img src="https://plusitservicios.com/wp-content/uploads/2021/07/Marca-ITBA-Color-ALTA-1600x786.png" height="145" ></a>
 
-# Análisis Económico 
+# Análisis Económico de las Políticas Públicas
+## Maestría en Policy Analysis
 <details>
 <summary>Slides</summary>
 <br>
